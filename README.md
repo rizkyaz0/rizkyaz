@@ -57,7 +57,6 @@ This README uses assets and subtle color choices that look great in both dark & 
 - Secondary accent: **Purple `#7C3AED`**  
 - Glassmorphism cards, soft shadows, and minimal spacing
 
-> Tip: GitHub automatically applies dark/light; images and badges used are chosen to be visible in both modes.
 
 ---
 
@@ -72,48 +71,6 @@ This README uses assets and subtle color choices that look great in both dark & 
 
 ---
 
-## ✨ Featured Projects
-> _cards styled to look like a minimal project grid; replace images/links with your real ones_
-
-| Project | What it is |
-|---|---|
-| **The Scale of Us** | Cinematic scroll storytelling built with Next.js + Framer Motion. |
-| **Portfolio Next (this template)** | Modern portfolio with dark-mode, SVG effects, and glass cards. |
-| **Admin Dashboard UI** | Responsive admin dashboard with charts & auth flows. |
-
----
-
-## 🔮 Visual & Animated Flair
-- **Typing Intro** generated via Readme Typing SVG.  
-- **Avatar** placeholder from DiceBear (SVG) — replaces easily with personal photo later.  
-- **Animated "particle"** GIF for flair (non-js, plays everywhere):
-
-<p align="center">
-  <img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="420" alt="particles"/>
-</p>
-
----
-
-## 🎮 Konami "Easter Reveal" (no-JS friendly)
-GitHub strips JS in README, so real-time key capture isn't possible here — but here's a neat clickable reveal that acts as your Easter Egg. Click **Open Secret** to reveal the magic.
-
-<details>
-  <summary style="cursor:pointer">✨ Open Secret (Konami Reveal)</summary>
-
-  <p align="center">
-    <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" width="220" alt="celebrate"/>
-  </p>
-
-  <h3 align="center">You found it 🎉</h3>
-  <p align="center">Konami code activated! Here's a secret shoutout:</p>
-
-  > **“Keep building, keep experimenting — the web is your canvas.”**  
-  <p align="center">— — —</p>
-
-</details>
-
-> If you want the real keyboard-reactive Konami experience, host this README as a **GitHub Page / Next.js site** and I’ll drop the exact JS snippet for keyboard detection, sounds, and particle effects.
-
 ---
 
 ## 📊 GitHub Stats
@@ -124,8 +81,3 @@ GitHub strips JS in README, so real-time key capture isn't possible here — but
 
 ---
 
-## 🧭 How to Replace Avatar / Add Photo Later
-1. Upload your image to the repo (e.g. `assets/me.jpg`).  
-2. Replace the avatar image line near top:
-```md
-<img src="https://api.dicebear.com/6.x/adventurer/svg?seed=rizkyaz0" ... />
