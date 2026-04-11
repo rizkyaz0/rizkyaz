@@ -50,16 +50,6 @@ I'm a frontend-first developer who builds modern, interactive user experiences w
 
 ---
 
-## 🎨 Visual Theme (Auto Adaptive)
-This README uses assets and subtle color choices that look great in both dark & light GitHub themes:
-
-- Primary accent: **Neon Cyan `#00F5FF`**  
-- Secondary accent: **Purple `#7C3AED`**  
-- Glassmorphism cards, soft shadows, and minimal spacing
-
-
----
-
 ## 🛠 Tech Stack
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js" alt="next"/>
